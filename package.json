@@ -18,7 +18,7 @@
     "type": "git",
     "url": "https://github.com/vesta-cx/cleanc.git"
   },
-  "license": "MIT",
+  "license": "MPL-2.0",
   "author": "vesta",
   "type": "module",
   "exports": {
